@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["category", "priority", "summary"],
+  "properties": {
+    "category": {"type": "string", "enum": ["billing", "technical", "general", "unknown"]},
+    "priority": {"type": "string", "enum": ["high", "normal", "unknown"]},
+    "summary": {"type": "string", "minLength": 1, "maxLength": 160}
+  }
+}

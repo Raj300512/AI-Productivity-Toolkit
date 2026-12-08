@@ -33,3 +33,7 @@ The evaluator checks JSON structure and expected category/priority against a fix
 ## Responsible use
 
 Do not enter confidential data. Check facts, generated code and resume claims. Treat research citations as unverified until checked. AI-generated emails should be reviewed before sending.
+
+## Task 02 — Structured Output
+
+[Open the Task 02 project](task-02-structured-output/) for JSON schema validation, typed results, retries, and a local Ollama model adapter. The offline demo and nine tests pass; live model execution remains to be verified.
