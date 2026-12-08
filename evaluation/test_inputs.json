@@ -1,0 +1,26 @@
+[
+  {
+    "id": "T1",
+    "ticket": "My invoice shows a charge I never approved.",
+    "expected": {
+      "category": "billing",
+      "priority": "high"
+    }
+  },
+  {
+    "id": "T2",
+    "ticket": "The app closes every time I open it, so I cannot access my account.",
+    "expected": {
+      "category": "technical",
+      "priority": "high"
+    }
+  },
+  {
+    "id": "T3",
+    "ticket": "Can you tell me whether weekend support is available?",
+    "expected": {
+      "category": "general",
+      "priority": "normal"
+    }
+  }
+]

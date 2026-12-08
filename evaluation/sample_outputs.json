@@ -1,0 +1,22 @@
+{
+  "V1": {
+    "T1": "Billing issue",
+    "T2": "Technical issue",
+    "T3": "General inquiry"
+  },
+  "V2": {
+    "T1": "{\"category\":\"billing\"}",
+    "T2": "{\"category\":\"technical\"}",
+    "T3": "{\"category\":\"general\"}"
+  },
+  "V3": {
+    "T1": "{\"category\":\"billing\",\"priority\":\"normal\"}",
+    "T2": "{\"category\":\"technical\",\"priority\":\"high\"}",
+    "T3": "{\"category\":\"general\",\"priority\":\"normal\"}"
+  },
+  "V4": {
+    "T1": "{\"category\":\"billing\",\"priority\":\"high\"}",
+    "T2": "{\"category\":\"technical\",\"priority\":\"high\"}",
+    "T3": "{\"category\":\"general\",\"priority\":\"normal\"}"
+  }
+}
